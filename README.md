@@ -1,4 +1,4 @@
-# Hilbert Modularity — Paper III Computational Verification
+# Hilbert Modularity — Computational Verification
 
 Supplementary computational code for Mohit Tripathi's manuscript *Hilbert Modularity of Rank-2 Finite-Field Hypergeometric Functions with Odd Denominators*.
 
